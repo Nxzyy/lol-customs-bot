@@ -6,7 +6,7 @@ le bot fait deux équipes équilibrées, avec en option des rôles et des champi
 Même algorithme que le site (meilleure répartition possible, tirée au hasard parmi les ex æquo),
 mêmes rangs 0–10, même liste de champions par rôle.
 
-<!-- Ajoute ici une capture ou un GIF du bot en action, par exemple : ![Démo](docs/demo.gif) -->
+![Démo : le bot génère deux équipes équilibrées avec rôles et champions](docs/demo.gif)
 
 ## En bref
 
