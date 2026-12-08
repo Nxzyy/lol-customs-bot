@@ -19,7 +19,7 @@ mêmes rangs 0–10, même liste de champions par rôle.
 
 **Stack :** Node.js, discord.js v14, Upstash Redis, hébergement Render avec déploiement automatique depuis GitHub.
 
-> Besoin d'un bot sur mesure pour ton serveur ? Contacte-moi sur Discord.
+> Besoin d'un bot sur mesure pour ton serveur ? Contacte-moi sur Discord : **rrbn1**
 
 ## Installation
 
