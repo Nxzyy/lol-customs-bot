@@ -1,0 +1,19 @@
+{
+  "name": "lol-customs-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord : équipes équilibrées pour les customs League of Legends (port de rababoy.vercel.app)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "zip": "tar.exe -a -c -f bot-hosting.zip lancer-bot.bat index.js package.json package-lock.json .env src data",
+    "test": "node --test",
+    "envoyer-donnees": "node scripts/envoyer-donnees.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
